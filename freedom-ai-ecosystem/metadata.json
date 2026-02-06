@@ -1,0 +1,8 @@
+{
+  "name": "Freedom AI Ecosystem",
+  "description": "A comprehensive suite of AI-driven platforms including a digital workforce platform, language processing, R&D portal, and an intelligent assistant.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
